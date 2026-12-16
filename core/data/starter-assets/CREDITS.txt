@@ -1,0 +1,53 @@
+Pingrid Connect - bundled starter images
+=========================================
+
+The files in pins/ are the sample photographs the starter content
+generator uses. Every one is released under CC0 1.0 Universal, which is
+a public-domain dedication and is listed by the Free Software Foundation
+as GPL-compatible:
+
+  https://creativecommons.org/publicdomain/zero/1.0/
+  https://www.gnu.org/licenses/license-list.html#CC0
+
+CC0 waives copyright, so no attribution is required. The sources are
+listed anyway so that any file can be traced back and re-verified.
+All were found through Openverse (https://openverse.org), the
+WordPress project's own openly-licensed media search.
+
+Each image was converted to RGB, resized to fit 640x900 and re-encoded
+as a progressive JPEG; metadata was not carried over.
+
+FILE                 LICENCE    SOURCE
+-------------------- ---------- ----------------------------------------------
+arch-01.jpg          CC0 1.0    https://www.flickr.com/photos/29507259@N02/3606626940
+arch-02.jpg          CC0 1.0    https://www.flickr.com/photos/137643065@N06/24218696552
+arch-03.jpg          CC0 1.0    https://www.flickr.com/photos/71401718@N00/19730132566
+art-01.jpg           CC0 1.0    https://stocksnap.io/photo/watercolours-paint-B8VXWIYJAZ
+art-02.jpg           CC0 1.0    https://www.flickr.com/photos/71401718@N00/3926971334
+art-03.jpg           CC0 1.0    https://www.flickr.com/photos/71401718@N00/6455814263
+craft-01.jpg         CC0 1.0    https://www.flickr.com/photos/101561334@N08/27857224813
+craft-02.jpg         CC0 1.0    https://www.flickr.com/photos/59081381@N03/32782630078
+diy-01.jpg           CC0 1.0    https://www.flickr.com/photos/101561334@N08/28347871015
+diy-02.jpg           CC0 1.0    https://www.flickr.com/photos/101561334@N08/16925072133
+fashion-01.jpg       CC0 1.0    https://www.flickr.com/photos/132795455@N08/22062843021
+fashion-02.jpg       CC0 1.0    https://commons.wikimedia.org/w/index.php?curid=82023620
+fashion-03.jpg       CC0 1.0    https://www.flickr.com/photos/101561334@N08/9924190854
+fitness-01.jpg       CC0 1.0    https://www.flickr.com/photos/35034347371@N01/20472760469
+fitness-02.jpg       CC0 1.0    https://www.flickr.com/photos/130460019@N02/21152718709
+fitness-03.jpg       CC0 1.0    https://www.flickr.com/photos/135371437@N04/23673556034
+food-01.jpg          CC0 1.0    https://www.flickr.com/photos/29507259@N02/8538378880
+food-02.jpg          CC0 1.0    https://www.flickr.com/photos/29507259@N02/8538399590
+food-03.jpg          CC0 1.0    https://www.flickr.com/photos/85825630@N00/3455655809
+home-decor-01.jpg    CC0 1.0    https://www.flickr.com/photos/197722038@N06/55137487478
+home-decor-02.jpg    CC0 1.0    https://www.flickr.com/photos/197722038@N06/55137487483
+home-decor-03.jpg    CC0 1.0    https://www.flickr.com/photos/197722038@N06/55137487488
+photo-01.jpg         CC0 1.0    https://www.flickr.com/photos/135371437@N04/21827581301
+photo-02.jpg         CC0 1.0    https://www.flickr.com/photos/132795455@N08/16662196134
+photo-03.jpg         CC0 1.0    https://www.flickr.com/photos/132795455@N08/18502982581
+travel-01.jpg        CC0 1.0    https://www.flickr.com/photos/136594255@N06/28539231743
+travel-02.jpg        CC0 1.0    https://www.flickr.com/photos/136594255@N06/29124738396
+web-design-01.jpg    CC0 1.0    https://www.flickr.com/photos/71401718@N00/3006233559
+web-design-02.jpg    CC0 1.0    https://stocksnap.io/photo/office-work-42H3JH8QI5
+web-design-03.jpg    CC0 1.0    https://stocksnap.io/photo/home-office-QUU0AQABSN
+
+30 files.

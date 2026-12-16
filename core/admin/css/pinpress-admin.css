@@ -1,0 +1,91 @@
+/**
+ * Admin styles for Pinpress Core.
+ *
+ * @package Pinpress_Core
+ */
+
+.pinpress-submit-form {
+	max-width: 600px;
+}
+
+.pinpress-form .form-group {
+	margin-bottom: 20px;
+}
+
+.pinpress-form label {
+	display: block;
+	margin-bottom: 5px;
+	font-weight: 600;
+}
+
+.pinpress-form input[type="text"],
+.pinpress-form input[type="url"],
+.pinpress-form textarea,
+.pinpress-form select {
+	width: 100%;
+	padding: 8px 12px;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+}
+
+.pinpress-form .image-upload-area {
+	border: 2px dashed #ddd;
+	padding: 20px;
+	text-align: center;
+	border-radius: 4px;
+}
+
+.pinpress-form .image-preview img {
+	max-width: 300px;
+	height: auto;
+	margin-top: 10px;
+	border-radius: 4px;
+}
+
+.pinpress-form .form-message {
+	margin-top: 15px;
+	padding: 10px 15px;
+	border-radius: 4px;
+}
+
+.pinpress-form .form-message.success {
+	background-color: #d4edda;
+	color: #155724;
+	border: 1px solid #c3e6cb;
+}
+
+.pinpress-form .form-message.error {
+	background-color: #f8d7da;
+	color: #721c24;
+	border: 1px solid #f5c6cb;
+}
+
+/* ---------------------------------------------------------------------------
+   Upgrade prompts for features that need a paid plan.
+   Rendered by Pinpress_Features::upgrade_notice().
+   --------------------------------------------------------------------------- */
+
+.pinpress-upgrade-notice {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 12px;
+	max-width: 520px;
+	margin: 16px 0;
+	padding: 20px 22px;
+	border: 1px solid #dcdcde;
+	border-left: 4px solid #b4152c;
+	border-radius: 4px;
+	background: #fff;
+}
+
+.pinpress-upgrade-notice p {
+	margin: 0;
+	font-size: 14px;
+	line-height: 1.5;
+	color: #1d2327;
+}
+
+.pinpress-upgrade-notice .button {
+	flex: 0 0 auto;
+}

@@ -4,7 +4,7 @@ Tags: community, boards, masonry, social, feed
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -78,6 +78,10 @@ supply, and is disclosed in that version. None of their code ships in this
 build.
 
 == Changelog ==
+
+= 2.0.1 =
+* The Analytics, Leaderboard and Messages pages are no longer created by the free plugin; the Pingrid theme does not include those screens.
+* Updated for WordPress 7.2.
 
 = 2.0.0 =
 * Split from the Pingrid theme into a standalone engine plugin.

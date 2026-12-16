@@ -3,7 +3,7 @@
  * Plugin Name:       Pingrid Connect
  * Plugin URI:        https://pingrid.themesic.com/
  * Description:       The community engine behind Pingrid - boards, saves, follows, comments, a home feed and media tools. Works with the Pingrid theme or any theme.
- * Version:           2.0.0
+ * Version:           2.0.1
  * Requires at least: 6.2
  * Requires PHP:      8.0
  * Author:            Themesic

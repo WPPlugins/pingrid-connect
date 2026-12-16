@@ -43,7 +43,7 @@ if ( version_compare( PHP_VERSION, '8.0.0', '<' ) ) {
 // location so it is always right; the loader (theme functions.php or the plugin
 // main file) may pre-define these to point wherever it lives, and those win.
 define( 'PINPRESS_CORE_FILE', __FILE__ );
-define( 'PINPRESS_CORE_VERSION', '2.0.0' );
+define( 'PINPRESS_CORE_VERSION', '2.0.1' );
 
 if ( ! defined( 'PINPRESS_CORE_PATH' ) ) {
 	define( 'PINPRESS_CORE_PATH', trailingslashit( __DIR__ ) );
@@ -402,6 +402,13 @@ pinpress_core_load( 'inc/monetization/class-pinpress-commerce.php' );
 // Messaging.
 pinpress_core_load( 'inc/messaging/class-pinpress-user-blocks.php' );
 pinpress_core_load( 'inc/messaging/class-pinpress-messages.php' );
+
+// Analytics, leaderboard and messages pages. Paid build only.
+pinpress_core_load( 'inc/premium-pages/class-pinpress-premium-pages.php' );
+
+// Search by image, skin tone search, reactions, bulk upload, AI image, messaging buttons.
+// Answers the theme's hooks. Paid build only.
+pinpress_core_load( 'inc/premium-ui/class-pinpress-premium-ui.php' );
 
 // Notifications.
 pinpress_core_load( 'inc/notifications/class-pinpress-notification-triggers.php' );

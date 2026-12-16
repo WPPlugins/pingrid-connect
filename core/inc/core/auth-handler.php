@@ -766,33 +766,6 @@ function pinpress_core_create_pages() {
                 '_wp_page_template' => 'page-onboarding.php'
             )
         ),
-        array(
-            'post_title'  => 'Analytics',
-            'post_name'   => 'analytics',
-            'post_type'   => 'page',
-            'post_status' => 'publish',
-            'meta_input'  => array(
-                '_wp_page_template' => 'page-analytics.php'
-            )
-        ),
-        array(
-            'post_title'  => 'Leaderboard',
-            'post_name'   => 'leaderboard',
-            'post_type'   => 'page',
-            'post_status' => 'publish',
-            'meta_input'  => array(
-                '_wp_page_template' => 'page-leaderboard.php'
-            )
-        ),
-        array(
-            'post_title'  => 'Messages',
-            'post_name'   => 'messages',
-            'post_type'   => 'page',
-            'post_status' => 'publish',
-            'meta_input'  => array(
-                '_wp_page_template' => 'page-messages.php'
-            )
-        ),
     );
 
     foreach ($pages as $page) {
@@ -810,6 +783,41 @@ function pinpress_core_create_pages() {
     }
 }
 
+/**
+ * Draft the Analytics, Leaderboard and Messages pages that earlier versions made.
+ *
+ * Those screens are not part of the Pingrid theme any more, so a page still
+ * pointing at their template would show an empty page. Only pages that are
+ * published, still carry that template and have no content of their own are
+ * touched, and they are drafted rather than deleted so nothing is lost. The
+ * paid build creates the pages again, and publishes them, when it is installed.
+ */
+function pinpress_core_retire_premium_pages() {
+    if (class_exists('Pinpress_Premium_Pages')) {
+        return;
+    }
+
+    $templates = array(
+        'analytics'   => 'page-analytics.php',
+        'leaderboard' => 'page-leaderboard.php',
+        'messages'    => 'page-messages.php',
+    );
+
+    foreach ($templates as $slug => $template) {
+        $page = get_page_by_path($slug);
+
+        if (!$page || 'publish' !== $page->post_status) {
+            continue;
+        }
+
+        if (get_post_meta($page->ID, '_wp_page_template', true) !== $template || '' !== trim((string) $page->post_content)) {
+            continue;
+        }
+
+        wp_update_post(array('ID' => $page->ID, 'post_status' => 'draft'));
+    }
+}
+
 // Run on plugin activation
 add_action( 'after_switch_theme', 'pinpress_core_create_pages' );
 
@@ -818,11 +826,12 @@ add_action('after_switch_theme', 'pinpress_core_create_pages');
 
 // Check for missing pages on admin init (one-time per version)
 add_action('admin_init', function() {
-    $pages_version = '1.4.0'; // Increment when adding new pages (1.4.0: added analytics, leaderboard)
+    $pages_version = '1.5.0'; // Increment when adding new pages (1.5.0: analytics, leaderboard and messages moved to the paid build)
     $current_version = get_option('pinpress_pages_version', '1.0.0');
 
     if (version_compare($current_version, $pages_version, '<')) {
         pinpress_core_create_pages();
+        pinpress_core_retire_premium_pages();
         update_option('pinpress_pages_version', $pages_version);
     }
 });
